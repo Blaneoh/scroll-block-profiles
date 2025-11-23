@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+        <key>PayloadContent</key>
+        <array>
+                <dict>
+                        <key>DNSSettings</key>
+                        <dict>
+                                <key>ServerAddresses</key>
+                                <array>
+                                        <string>45.90.28.185</string>
+                                        <string>45.90.30.185</string>
+                                </array>
+                        </dict>
+                        <key>PayloadDescription</key>
+                        <string>Configures DNS settings for social media blocking</string>
+                        <key>PayloadDisplayName</key>
+                        <string>Scroll Block - Social Media Protection</string>
+                        <key>PayloadIdentifier</key>
+                        <string>com.scrollblock.app.dns.social.2025</string>
+                        <key>PayloadType</key>
+                        <string>com.apple.dnsSettings.managed</string>
+                        <key>PayloadUUID</key>
+                        <string>5D9A2E7F-3C1B-4A8D-9E2F-6B4C8A7D5E9F</string>
+                        <key>PayloadVersion</key>
+                        <integer>1</integer>
+                </dict>
+        </array>
+        <key>PayloadDescription</key>
+        <string>Installs DNS profile for content filtering (social media blocking)</string>
+        <key>PayloadDisplayName</key>
+        <string>Scroll Block - Social Media Protection</string>
+        <key>PayloadIdentifier</key>
+        <string>com.scrollblock.app.profile.social.2025</string>
+        <key>PayloadRemovalDisallowed</key>
+        <false/>
+        <key>PayloadType</key>
+        <string>Configuration</string>
+        <key>PayloadUUID</key>
+        <string>2A8E6D4C-9F3B-4E7A-8D1C-5B9F4E3A7D6C</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+</dict>
+</plist>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+        <key>PayloadContent</key>
+        <array>
+                <dict>
+                        <key>DNSSettings</key>
+                        <dict>
+                                <key>ServerAddresses</key>
+                                <array>
+                                        <string>45.90.28.15</string>
+                                        <string>45.90.30.15</string>
+                                </array>
+                        </dict>
+                        <key>PayloadDescription</key>
+                        <string>Configures DNS settings for porn blocking</string>
+                        <key>PayloadDisplayName</key>
+                        <string>Scroll Block - Porn Protection</string>
+                        <key>PayloadIdentifier</key>
+                        <string>com.scrollblock.app.dns.porn.2025</string>
+                        <key>PayloadType</key>
+                        <string>com.apple.dnsSettings.managed</string>
+                        <key>PayloadUUID</key>
+                        <string>8F4E2A9C-1D7B-4E3A-9C8F-2D1E4A7B9C3F</string>
+                        <key>PayloadVersion</key>
+                        <integer>1</integer>
+                </dict>
+        </array>
+        <key>PayloadDescription</key>
+        <string>Installs DNS profile for content filtering (porn blocking)</string>
+        <key>PayloadDisplayName</key>
+        <string>Scroll Block - Porn Protection</string>
+        <key>PayloadIdentifier</key>
+        <string>com.scrollblock.app.profile.porn.2025</string>
+        <key>PayloadRemovalDisallowed</key>
+        <false/>
+        <key>PayloadType</key>
+        <string>Configuration</string>
+        <key>PayloadUUID</key>
+        <string>3B7F9E2D-4C8A-4F1E-8D9C-7A6E5B4F3D2A</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+</dict>
+</plist>
